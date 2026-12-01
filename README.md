@@ -1,5 +1,7 @@
 # ✊✋✌️ Taş Kağıt Makas
 
+![Taş Kağıt Makas](proje-tkm.jpg)
+
 C# ile yazılmış mini konsol oyunu. Bota karşı oynarsın, skor tutulur.
 
 ## Nasıl oynanır?
@@ -10,6 +12,6 @@ C# ile yazılmış mini konsol oyunu. Bota karşı oynarsın, skor tutulur.
 
 [.NET SDK](https://dotnet.microsoft.com/download) 8 veya üzeri gerekir. Proje klasöründe:
 
-```bash
+~~~bash
 dotnet run
-```
+~~~
